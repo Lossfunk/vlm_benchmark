@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Results / artifacts (code-only repo: nothing generated is committed)
+results/
+eval_results/
+outputs/
+checkpoints/
+checkpoints_direct/
+ood_eval/results/
+ood_eval/data/
+*.json
+*.jsonl
+*.csv
+*.parquet
+*.log
+
+# Model / training artifacts
+wandb/
+unsloth_compiled_cache/
+*.ckpt
+*.safetensors
+*.bin
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
