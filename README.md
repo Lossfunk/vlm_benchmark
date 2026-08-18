@@ -188,8 +188,8 @@ Judge OOD JSONs with `post_training/llm_judge.py` pointed at `ood_eval/results/`
 ## Citation
 
 ```bibtex
-@article{singla2026seeorguess,
-  title={Do Vision--Language Models See or Guess? Measuring and Reducing Textual-Prior Reliance with a Phrasing-Controlled Benchmark},
+@article{singla2026vision,
+  title={Do Vision-Language Models See or Guess? Measuring and Reducing Textual-Prior Reliance with a Phrasing-Controlled Benchmark},
   author={Singla, Pratham and Garg, Shivank and Singh, Vihan and Chopra, Paras},
   journal={arXiv preprint arXiv:2606.10400},
   year={2026}
