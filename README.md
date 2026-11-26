@@ -185,6 +185,10 @@ bash run_ood_evals_c.sh --hf_token "$HF_TOKEN"   # chat + direct adapters
 
 Judge OOD JSONs with `post_training/llm_judge.py` pointed at `ood_eval/results/`.
 
+The [Gemma 4 GRPO training workflow](post_training/gemma/README.md) uses a
+separate trainer and vLLM environment. It supports the same four training
+conditions and saves a separate adapter for each.
+
 ## Citation
 
 ```bibtex
